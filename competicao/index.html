@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="description" content="Simulador de planejamento da Olimpíada de Puzzles e da Competição de Jogos e Quebra-Cabeças do LeMA.">
+  <title>Desafio LeMA · Simulador da comissão</title>
+  <link rel="icon" href="../marca.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../estilo.css?v=4">
+  <script type="module" src="../public.mjs?v=4"></script>
+</head>
+<body>
+  <a class="skip" href="#principal">Ir ao conteúdo</a>
+  <header class="mast">
+    <div class="wrap mast-inner">
+      <a class="brand" href="../"><img class="logo" src="../marca.svg" width="42" height="42" alt=""><span><strong>Desafio LeMA</strong><small>Licenciandos em Matemática em Ação</small></span></a>
+      <a class="private" href="https://desafio-lema-simulador.pastelkey1.chatgpt.site/simulador"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="6" y="11" width="12" height="9" rx="2"/><path d="M8 11V8a4 4 0 1 1 8 0v3m-4 3v3"/></svg> Área do responsável</a>
+    </div>
+  </header>
+  <main class="wrap" id="principal">
+    <section class="hero" aria-labelledby="title">
+      <div class="hero-text">
+        <p class="edition">Planejamento da comissão</p>
+        <h1 id="title">Propostas do<br><span class="hero-name">Desafio LeMA</span></h1>
+        <p>Confira as propostas da Olimpíada e da Competição para a final presencial na UEPG.</p>
+        <p class="public-example">Cenário demonstrativo · resultados fictícios</p>
+      </div>
+      <div class="hero-art">
+        <span class="tangram tangram-amber" aria-hidden="true"></span>
+        <span class="tangram tangram-violet" aria-hidden="true"></span>
+        <span class="tangram tangram-blue" aria-hidden="true"></span>
+        <span class="tangram tangram-green" aria-hidden="true"></span>
+        <img class="hero-logo" src="../lema-logo.webp" width="2048" height="1711" alt="Logomarca do projeto Licenciandos em Matemática em Ação">
+      </div>
+    </section>
+    <nav class="nav" aria-label="Seções do simulador">
+      <a href="../" data-tab="comparar">Comparar</a>
+      <a href="../olimpiada/" data-tab="olimpiada"><span class="nav-letter a">A</span> Olimpíada</a>
+      <a href="../competicao/" data-tab="competicao" aria-current="page"><span class="nav-letter b">B</span> Competição</a>
+      <a href="../comissao/" data-tab="comissao">Comissão e hipóteses</a>
+    </nav>
+    <div class="layout public-layout">
+      <section id="workspace" aria-label="Resultados do cenário demonstrativo"><div class="heading"><span class="badge b">B</span><div><h2 tabindex="-1" id="section-heading">Competição de Jogos e Quebra-Cabeças</h2><p>Disputas cronometradas em grupos e mata-mata, com um desafio próprio por nível.</p></div></div>
+    <div class="panel overview b">
+    <div class="statgrid"><div class="metric"><strong>8</strong><small>postos operáveis</small></div><div class="metric"><strong>4</strong><small>duelos simultâneos</small></div><div class="metric"><strong>45</strong><small>kits com reserva</small></div></div>
+    <div class="overview-foot"><span class="status">Cabe na janela</span><span>7 h 30 min na UEPG</span></div>
+  </div>
+    <div class="section-tools"><button type="button" class="button text-button" id="toggle-sections">Expandir todas as seções</button></div>
+    
+    <details class="panel section-fold fold" data-fold-id="b-resources">
+    <summary class="fold-summary"><h3 class="fold-title"><span>Postos, arbitragem e materiais</span><small>Grupos, vagas e kits por nível</small></h3></summary>
+    <div class="fold-body">
+    <p>Reserve 8 cronômetros para o pico. As salas e os árbitros são reutilizados entre níveis. A recepção, montagem de kits e mesa de resultados exigem equipe de apoio.</p>
+    <p class="subtle scroll-help">Deslize a tabela para ver todas as colunas.</p>
+    <div class="table-scroll" tabindex="0" role="region" aria-label="Tabela de nível"><table class=""><thead><tr>
+    <th scope="col">Nível</th><th scope="col">Grupos</th><th scope="col">Vagas máx.</th><th scope="col">Kits + reserva</th></tr></thead><tbody><tr><th scope="row">N1 · 1º–3º EF</th><td>4</td><td>8</td><td>8 + 1</td></tr><tr><th scope="row">N2 · 4º–5º EF</th><td>4</td><td>8</td><td>8 + 1</td></tr><tr><th scope="row">N3 · 6º–7º EF</th><td>4</td><td>8</td><td>8 + 1</td></tr><tr><th scope="row">N4 · 8º–9º EF</th><td>4</td><td>8</td><td>8 + 1</td></tr><tr><th scope="row">N5 · Ensino Médio</th><td>2</td><td>4</td><td>8 + 1</td></tr></tbody></table></div>
+    
+    </div>
+  </details>
+    <details class="panel section-fold fold" data-fold-id="b-schedule">
+    <summary class="fold-summary"><h3 class="fold-title"><span>Programação no dia da final</span><small>7 h 30 min de programação</small></h3></summary>
+    <div class="fold-body"><p>Semana 12 (sugestão) · Cabe na janela. Duração programada de 7 h 30 min para uma janela de 9 h. A final e a disputa de bronze usam a mesma faixa quando houver postos suficientes.</p>
+    <ul class="schedule-list"><li><span class="timeslot">08:20–09:35</span><span><strong>N1 · Mosaico geométrico</strong> · Grupos até 08:50, seguidos de conferência e chave</span></li><li><span class="timeslot">09:35–11:02</span><span><strong>N2 · Tangram de sete peças</strong> · Grupos até 10:11, seguidos de conferência e chave</span></li><li><span class="timeslot">11:02–12:29</span><span><strong>N3 · Quebra-cabeça deslizante 3 × 3</strong> · Grupos até 11:38, seguidos de conferência e chave</span></li><li><span class="timeslot">12:29–13:44</span><span><strong>N4 · Cubo mágico 2 × 2</strong> · Grupos até 12:53, seguidos de conferência e chave</span></li><li><span class="timeslot">13:44–14:55</span><span><strong>N5 · Cubo mágico 3 × 3</strong> · Grupos até 14:12, seguidos de conferência e chave</span></li></ul>
+    <div class="callout">Recepção às 08:00. Cerimônia das <strong>15:05–15:30</strong> no dia da final, após a conferência geral. Há até 15 posições de pódio para os inscritos. A simulação atribuiu 15 posições.</div>
+    </div>
+  </details>
+    <details class="panel section-fold fold" data-fold-id="b-bracket" open>
+    <summary class="fold-summary"><h3 class="fold-title"><span>Simulação do chaveamento</span><small>Classificação por nível e duelos</small></h3></summary>
+    <div class="fold-body"><div class="detail-intro"><p>Classificação e tempos fictícios do cenário demonstrativo.</p>
+      <div class="field"><label for="level-choice">Nível do chaveamento</label><select id="level-choice"><option value="0" selected>N1 · 1º–3º EF</option><option value="1">N2 · 4º–5º EF</option><option value="2">N3 · 6º–7º EF</option><option value="3">N4 · 8º–9º EF</option><option value="4">N5 · Ensino Médio</option></select></div>
+    </div><div id="bracket-content">
+    <div class="group-grid"><details class="group"><summary>Grupo A · 6 inscritos · 2 classificados</summary>
+      <p class="subtle scroll-help">Deslize a tabela para ver todas as colunas.</p>
+    <div class="table-scroll" tabindex="0" role="region" aria-label="Tabela de estudante"><table class=""><thead><tr>
+    <th scope="col">Estudante</th><th scope="col">1ª / 2ª tentativa</th><th scope="col">Chave</th></tr></thead><tbody><tr><th scope="row">E18 · Escola 11</th><td>145,41 s / 47,42 s</td><td>Cabeça 2</td></tr><tr><th scope="row">E1 · Escola 10</th><td>50,59 s / 174,68 s</td><td>Cabeça 5</td></tr><tr><th scope="row">E9 · Escola 9</th><td>50,77 s / inválida</td><td>—</td></tr><tr><th scope="row">E14 · Escola 5</th><td>inválida / 50,91 s</td><td>—</td></tr><tr><th scope="row">E5 · Escola 1</th><td>175,62 s / 56,66 s</td><td>—</td></tr><tr><th scope="row">E22 · Escola 8</th><td>88,71 s / inválida</td><td>—</td></tr></tbody></table></div></details><details class="group"><summary>Grupo B · 6 inscritos · 2 classificados</summary>
+      <p class="subtle scroll-help">Deslize a tabela para ver todas as colunas.</p>
+    <div class="table-scroll" tabindex="0" role="region" aria-label="Tabela de estudante"><table class=""><thead><tr>
+    <th scope="col">Estudante</th><th scope="col">1ª / 2ª tentativa</th><th scope="col">Chave</th></tr></thead><tbody><tr><th scope="row">E6 · Escola 11</th><td>62,30 s / 79,68 s</td><td>Cabeça 7</td></tr><tr><th scope="row">E2 · Escola 5</th><td>160,30 s / 70,52 s</td><td>Cabeça 8</td></tr><tr><th scope="row">E13 · Escola 10</th><td>73,15 s / 126,03 s</td><td>—</td></tr><tr><th scope="row">E17 · Escola 1</th><td>92,32 s / 101,95 s</td><td>—</td></tr><tr><th scope="row">E21 · Escola 9</th><td>144,27 s / 119,62 s</td><td>—</td></tr><tr><th scope="row">E10 · Escola 8</th><td>122,52 s / inválida</td><td>—</td></tr></tbody></table></div></details><details class="group"><summary>Grupo C · 6 inscritos · 2 classificados</summary>
+      <p class="subtle scroll-help">Deslize a tabela para ver todas as colunas.</p>
+    <div class="table-scroll" tabindex="0" role="region" aria-label="Tabela de estudante"><table class=""><thead><tr>
+    <th scope="col">Estudante</th><th scope="col">1ª / 2ª tentativa</th><th scope="col">Chave</th></tr></thead><tbody><tr><th scope="row">E11 · Escola 2</th><td>46,58 s / 154,72 s</td><td>Cabeça 1</td></tr><tr><th scope="row">E20 · Escola 6</th><td>48,72 s / 139,58 s</td><td>Cabeça 3</td></tr><tr><th scope="row">E16 · Escola 3</th><td>80,61 s / 89,15 s</td><td>—</td></tr><tr><th scope="row">E7 · Escola 7</th><td>90,44 s / 172,49 s</td><td>—</td></tr><tr><th scope="row">E3 · Escola 12</th><td>132,31 s / 101,30 s</td><td>—</td></tr><tr><th scope="row">E24 · Escola 4</th><td>131,59 s / 110,06 s</td><td>—</td></tr></tbody></table></div></details><details class="group"><summary>Grupo D · 6 inscritos · 2 classificados</summary>
+      <p class="subtle scroll-help">Deslize a tabela para ver todas as colunas.</p>
+    <div class="table-scroll" tabindex="0" role="region" aria-label="Tabela de estudante"><table class=""><thead><tr>
+    <th scope="col">Estudante</th><th scope="col">1ª / 2ª tentativa</th><th scope="col">Chave</th></tr></thead><tbody><tr><th scope="row">E4 · Escola 3</th><td>61,82 s / 49,99 s</td><td>Cabeça 4</td></tr><tr><th scope="row">E19 · Escola 7</th><td>51,35 s / 86,86 s</td><td>Cabeça 6</td></tr><tr><th scope="row">E23 · Escola 2</th><td>53,48 s / 103,49 s</td><td>—</td></tr><tr><th scope="row">E12 · Escola 4</th><td>71,04 s / 117,45 s</td><td>—</td></tr><tr><th scope="row">E8 · Escola 6</th><td>113,53 s / 154,23 s</td><td>—</td></tr><tr><th scope="row">E15 · Escola 12</th><td>169,74 s / 173,47 s</td><td>—</td></tr></tbody></table></div></details></div>
+    
+    <div class="bracket"><div class="round"><h4>Quartas de final</h4><small>09:00–09:10</small>
+    <div class="match"><strong>Duelo 1</strong><span class="player">E11 · Escola 2 · 115,56 s / 118,58 s</span><span class="player win">E2 · Escola 5 · 47,22 s / 92,82 s</span>
+        <small>Avança ou vence: E2 · Escola 5</small></div><div class="match"><strong>Duelo 2</strong><span class="player win">E4 · Escola 3 · 54,24 s / 134,34 s</span><span class="player">E1 · Escola 10 · 128,82 s / 72,99 s</span>
+        <small>Avança ou vence: E4 · Escola 3</small></div><div class="match"><strong>Duelo 3</strong><span class="player win">E18 · Escola 11 · 65,24 s / 57,99 s</span><span class="player">E6 · Escola 11 · 149,37 s / 95,53 s</span>
+        <small>Avança ou vence: E18 · Escola 11</small></div><div class="match"><strong>Duelo 4</strong><span class="player win">E20 · Escola 6 · 163,08 s / 108,42 s</span><span class="player">E19 · Escola 7 · inválida / 108,98 s</span>
+        <small>Avança ou vence: E20 · Escola 6</small></div></div><div class="round"><h4>Semifinais</h4><small>09:10–09:20</small>
+    <div class="match"><strong>Duelo 1</strong><span class="player win">E2 · Escola 5 · 99,70 s / 95,41 s</span><span class="player">E4 · Escola 3 · 103,99 s / 114,80 s</span>
+        <small>Avança ou vence: E2 · Escola 5</small></div><div class="match"><strong>Duelo 2</strong><span class="player win">E18 · Escola 11 · 75,39 s / 88,06 s</span><span class="player">E20 · Escola 6 · 152,32 s / 174,00 s</span>
+        <small>Avança ou vence: E18 · Escola 11</small></div></div><div class="round"><h4>Final</h4><small>09:20–09:30</small>
+    <div class="match"><strong>Ouro e prata</strong><span class="player win">E2 · Escola 5 · 80,43 s / inválida</span><span class="player">E18 · Escola 11 · 150,17 s / 132,45 s</span>
+        <small>Avança ou vence: E2 · Escola 5</small></div><div class="match"><strong>Disputa de bronze</strong><span class="player win">E4 · Escola 3 · 111,55 s / 108,05 s</span><span class="player">E20 · Escola 6 · 136,04 s / 130,35 s</span>
+        <small>Avança ou vence: E4 · Escola 3</small></div></div></div>
+    <div class="callout"><strong>Ouro</strong> E2 · Escola 5 · <strong>Prata</strong> E18 · Escola 11 · <strong>Bronze</strong> E4 · Escola 3</div></div>
+    <template id="bracket-level-0">
+    <div class="group-grid"><details class="group"><summary>Grupo A · 6 inscritos · 2 classificados</summary>
+      <p class="subtle scroll-help">Deslize a tabela para ver todas as colunas.</p>
+    <div class="table-scroll" tabindex="0" role="region" aria-label="Tabela de estudante"><table class=""><thead><tr>
+    <th scope="col">Estudante</th><th scope="col">1ª / 2ª tentativa</th><th scope="col">Chave</th></tr></thead><tbody><tr><th scope="row">E18 · Escola 11</th><td>145,41 s / 47,42 s</td><td>Cabeça 2</td></tr><tr><th scope="row">E1 · Escola 10</th><td>50,59 s / 174,68 s</td><td>Cabeça 5</td></tr><tr><th scope="row">E9 · Escola 9</th><td>50,77 s / inválida</td><td>—</td></tr><tr><th scope="row">E14 · Escola 5</th><td>inválida / 50,91 s</td><td>—</td></tr><tr><th scope="row">E5 · Escola 1</th><td>175,62 s / 56,66 s</td><td>—</td></tr><tr><th scope="row">E22 · Escola 8</th><td>88,71 s / inválida</td><td>—</td></tr></tbody></table></div></details><details class="group"><summary>Grupo B · 6 inscritos · 2 classificados</summary>
+      <p class="subtle scroll-help">Deslize a tabela para ver todas as colunas.</p>
+    <div class="table-scroll" tabindex="0" role="region" aria-label="Tabela de estudante"><table class=""><thead><tr>
+    <th scope="col">Estudante</th><th scope="col">1ª / 2ª tentativa</th><th scope="col">Chave</th></tr></thead><tbody><tr><th scope="row">E6 · Escola 11</th><td>62,30 s / 79,68 s</td><td>Cabeça 7</td></tr><tr><th scope="row">E2 · Escola 5</th><td>160,30 s / 70,52 s</td><td>Cabeça 8</td></tr><tr><th scope="row">E13 · Escola 10</th><td>73,15 s / 126,03 s</td><td>—</td></tr><tr><th scope="row">E17 · Escola 1</th><td>92,32 s / 101,95 s</td><td>—</td></tr><tr><th scope="row">E21 · Escola 9</th><td>144,27 s / 119,62 s</td><td>—</td></tr><tr><th scope="row">E10 · Escola 8</th><td>122,52 s / inválida</td><td>—</td></tr></tbody></table></div></details><details class="group"><summary>Grupo C · 6 inscritos · 2 classificados</summary>
+      <p class="subtle scroll-help">Deslize a tabela para ver todas as colunas.</p>
+    <div class="table-scroll" tabindex="0" role="region" aria-label="Tabela de estudante"><table class=""><thead><tr>
+    <th scope="col">Estudante</th><th scope="col">1ª / 2ª tentativa</th><th scope="col">Chave</th></tr></thead><tbody><tr><th scope="row">E11 · Escola 2</th><td>46,58 s / 154,72 s</td><td>Cabeça 1</td></tr><tr><th scope="row">E20 · Escola 6</th><td>48,72 s / 139,58 s</td><td>Cabeça 3</td></tr><tr><th scope="row">E16 · Escola 3</th><td>80,61 s / 89,15 s</td><td>—</td></tr><tr><th scope="row">E7 · Escola 7</th><td>90,44 s / 172,49 s</td><td>—</td></tr><tr><th scope="row">E3 · Escola 12</th><td>132,31 s / 101,30 s</td><td>—</td></tr><tr><th scope="row">E24 · Escola 4</th><td>131,59 s / 110,06 s</td><td>—</td></tr></tbody></table></div></details><details class="group"><summary>Grupo D · 6 inscritos · 2 classificados</summary>
+      <p class="subtle scroll-help">Deslize a tabela para ver todas as colunas.</p>
+    <div class="table-scroll" tabindex="0" role="region" aria-label="Tabela de estudante"><table class=""><thead><tr>
+    <th scope="col">Estudante</th><th scope="col">1ª / 2ª tentativa</th><th scope="col">Chave</th></tr></thead><tbody><tr><th scope="row">E4 · Escola 3</th><td>61,82 s / 49,99 s</td><td>Cabeça 4</td></tr><tr><th scope="row">E19 · Escola 7</th><td>51,35 s / 86,86 s</td><td>Cabeça 6</td></tr><tr><th scope="row">E23 · Escola 2</th><td>53,48 s / 103,49 s</td><td>—</td></tr><tr><th scope="row">E12 · Escola 4</th><td>71,04 s / 117,45 s</td><td>—</td></tr><tr><th scope="row">E8 · Escola 6</th><td>113,53 s / 154,23 s</td><td>—</td></tr><tr><th scope="row">E15 · Escola 12</th><td>169,74 s / 173,47 s</td><td>—</td></tr></tbody></table></div></details></div>
+    
+    <div class="bracket"><div class="round"><h4>Quartas de final</h4><small>09:00–09:10</small>
+    <div class="match"><strong>Duelo 1</strong><span class="player">E11 · Escola 2 · 115,56 s / 118,58 s</span><span class="player win">E2 · Escola 5 · 47,22 s / 92,82 s</span>
+        <small>Avança ou vence: E2 · Escola 5</small></div><div class="match"><strong>Duelo 2</strong><span class="player win">E4 · Escola 3 · 54,24 s / 134,34 s</span><span class="player">E1 · Escola 10 · 128,82 s / 72,99 s</span>
+        <small>Avança ou vence: E4 · Escola 3</small></div><div class="match"><strong>Duelo 3</strong><span class="player win">E18 · Escola 11 · 65,24 s / 57,99 s</span><span class="player">E6 · Escola 11 · 149,37 s / 95,53 s</span>
+        <small>Avança ou vence: E18 · Escola 11</small></div><div class="match"><strong>Duelo 4</strong><span class="player win">E20 · Escola 6 · 163,08 s / 108,42 s</span><span class="player">E19 · Escola 7 · inválida / 108,98 s</span>
+        <small>Avança ou vence: E20 · Escola 6</small></div></div><div class="round"><h4>Semifinais</h4><small>09:10–09:20</small>
+    <div class="match"><strong>Duelo 1</strong><span class="player win">E2 · Escola 5 · 99,70 s / 95,41 s</span><span class="player">E4 · Escola 3 · 103,99 s / 114,80 s</span>
+        <small>Avança ou vence: E2 · Escola 5</small></div><div class="match"><strong>Duelo 2</strong><span class="player win">E18 · Escola 11 · 75,39 s / 88,06 s</span><span class="player">E20 · Escola 6 · 152,32 s / 174,00 s</span>
+        <small>Avança ou vence: E18 · Escola 11</small></div></div><div class="round"><h4>Final</h4><small>09:20–09:30</small>
+    <div class="match"><strong>Ouro e prata</strong><span class="player win">E2 · Escola 5 · 80,43 s / inválida</span><span class="player">E18 · Escola 11 · 150,17 s / 132,45 s</span>
+        <small>Avança ou vence: E2 · Escola 5</small></div><div class="match"><strong>Disputa de bronze</strong><span class="player win">E4 · Escola 3 · 111,55 s / 108,05 s</span><span class="player">E20 · Escola 6 · 136,04 s / 130,35 s</span>
+        <small>Avança ou vence: E4 · Escola 3</small></div></div></div>
+    <div class="callout"><strong>Ouro</strong> E2 · Escola 5 · <strong>Prata</strong> E18 · Escola 11 · <strong>Bronze</strong> E4 · Escola 3</div></template><template id="bracket-level-1">
+    <div class="group-grid"><details class="group"><summary>Grupo A · 6 inscritos · 2 classificados</summary>
+      <p class="subtle scroll-help">Deslize a tabela para ver todas as colunas.</p>
+    <div class="table-scroll" tabindex="0" role="region" aria-label="Tabela de estudante"><table class=""><thead><tr>
+    <th scope="col">Estudante</th><th scope="col">1ª / 2ª tentativa</th><th scope="col">Chave</th></tr></thead><tbody><tr><th scope="row">E1 · Escola 1</th><td>165,55 s / 58,98 s</td><td>Cabeça 1</td></tr><tr><th scope="row">E9 · Escola 12</th><td>65,19 s / 138,15 s</td><td>Cabeça 3</td></tr><tr><th scope="row">E22 · Escola 11</th><td>128,22 s / 173,87 s</td><td>—</td></tr><tr><th scope="row">E18 · Escola 7</th><td>156,37 s / 225,11 s</td><td>—</td></tr><tr><th scope="row">E5 · Escola 4</th><td>175,21 s / 173,75 s</td><td>—</td></tr><tr><th scope="row">E14 · Escola 9</th><td>196,50 s / 185,76 s</td><td>—</td></tr></tbody></table></div></details><details class="group"><summary>Grupo B · 6 inscritos · 2 classificados</summary>
+      <p class="subtle scroll-help">Deslize a tabela para ver todas as colunas.</p>
+    <div class="table-scroll" tabindex="0" role="region" aria-label="Tabela de estudante"><table class=""><thead><tr>
+    <th scope="col">Estudante</th><th scope="col">1ª / 2ª tentativa</th><th scope="col">Chave</th></tr></thead><tbody><tr><th scope="row">E13 · Escola 1</th><td>62,04 s / 234,53 s</td><td>Cabeça 2</td></tr><tr><th scope="row">E10 · Escola 11</th><td>120,84 s / 178,57 s</td><td>Cabeça 8</td></tr><tr><th scope="row">E6 · Escola 7</th><td>177,82 s / 143,31 s</td><td>—</td></tr><tr><th scope="row">E21 · Escola 12</th><td>174,97 s / 158,15 s</td><td>—</td></tr><tr><th scope="row">E17 · Escola 4</th><td>221,87 s / 171,01 s</td><td>—</td></tr><tr><th scope="row">E2 · Escola 9</th><td>181,76 s / 180,88 s</td><td>—</td></tr></tbody></table></div></details><details class="group"><summary>Grupo C · 6 inscritos · 2 classificados</summary>
+      <p class="subtle scroll-help">Deslize a tabela para ver todas as colunas.</p>
+    <div class="table-scroll" tabindex="0" role="region" aria-label="Tabela de estudante"><table class=""><thead><tr>
+    <th scope="col">Estudante</th><th scope="col">1ª / 2ª tentativa</th><th scope="col">Chave</th></tr></thead><tbody><tr><th scope="row">E20 · Escola 10</th><td>73,06 s / 196,19 s</td><td>Cabeça 4</td></tr><tr><th scope="row">E16 · Escola 6</th><td>97,86 s / 93,93 s</td><td>Cabeça 5</td></tr><tr><th scope="row">E3 · Escola 2</th><td>171,43 s / 111,03 s</td><td>—</td></tr><tr><th scope="row">E11 · Escola 8</th><td>120,24 s / 115,79 s</td><td>—</td></tr><tr><th scope="row">E24 · Escola 5</th><td>179,86 s / 175,70 s</td><td>—</td></tr><tr><th scope="row">E7 · Escola 3</th><td>232,39 s / 206,64 s</td><td>—</td></tr></tbody></table></div></details><details class="group"><summary>Grupo D · 6 inscritos · 2 classificados</summary>
+      <p class="subtle scroll-help">Deslize a tabela para ver todas as colunas.</p>
+    <div class="table-scroll" tabindex="0" role="region" aria-label="Tabela de estudante"><table class=""><thead><tr>
+    <th scope="col">Estudante</th><th scope="col">1ª / 2ª tentativa</th><th scope="col">Chave</th></tr></thead><tbody><tr><th scope="row">E8 · Escola 10</th><td>176,72 s / 95,19 s</td><td>Cabeça 6</td></tr><tr><th scope="row">E15 · Escola 2</th><td>208,04 s / 98,71 s</td><td>Cabeça 7</td></tr><tr><th scope="row">E19 · Escola 3</th><td>215,48 s / 113,37 s</td><td>—</td></tr><tr><th scope="row">E4 · Escola 6</th><td>169,85 s / 119,88 s</td><td>—</td></tr><tr><th scope="row">E12 · Escola 5</th><td>122,94 s / 189,98 s</td><td>—</td></tr><tr><th scope="row">E23 · Escola 8</th><td>196,85 s / 181,68 s</td><td>—</td></tr></tbody></table></div></details></div>
+    
+    <div class="bracket"><div class="round"><h4>Quartas de final</h4><small>10:21–10:33</small>
+    <div class="match"><strong>Duelo 1</strong><span class="player win">E1 · Escola 1 · 113,75 s / 209,63 s</span><span class="player">E10 · Escola 11 · 183,09 s / inválida</span>
+        <small>Avança ou vence: E1 · Escola 1</small></div><div class="match"><strong>Duelo 2</strong><span class="player win">E20 · Escola 10 · 80,29 s / 159,59 s</span><span class="player">E16 · Escola 6 · inválida / 98,80 s</span>
+        <small>Avança ou vence: E20 · Escola 10</small></div><div class="match"><strong>Duelo 3</strong><span class="player win">E13 · Escola 1 · 77,86 s / 182,24 s</span><span class="player">E15 · Escola 2 · 153,43 s / 80,02 s</span>
+        <small>Avança ou vence: E13 · Escola 1</small></div><div class="match"><strong>Duelo 4</strong><span class="player win">E9 · Escola 12 · 58,77 s / 84,21 s</span><span class="player">E8 · Escola 10 · 65,68 s / 225,19 s</span>
+        <small>Avança ou vence: E9 · Escola 12</small></div></div><div class="round"><h4>Semifinais</h4><small>10:33–10:45</small>
+    <div class="match"><strong>Duelo 1</strong><span class="player">E1 · Escola 1 · 148,02 s / 220,75 s</span><span class="player win">E20 · Escola 10 · 175,64 s / 76,32 s</span>
+        <small>Avança ou vence: E20 · Escola 10</small></div><div class="match"><strong>Duelo 2</strong><span class="player win">E13 · Escola 1 · inválida / 79,96 s</span><span class="player">E9 · Escola 12 · 187,71 s / 195,76 s</span>
+        <small>Avança ou vence: E13 · Escola 1</small></div></div><div class="round"><h4>Final</h4><small>10:45–10:57</small>
+    <div class="match"><strong>Ouro e prata</strong><span class="player">E20 · Escola 10 · 161,88 s / 128,38 s</span><span class="player win">E13 · Escola 1 · inválida / 121,20 s</span>
+        <small>Avança ou vence: E13 · Escola 1</small></div><div class="match"><strong>Disputa de bronze</strong><span class="player win">E1 · Escola 1 · 139,50 s / 60,74 s</span><span class="player">E9 · Escola 12 · 135,68 s / 207,21 s</span>
+        <small>Avança ou vence: E1 · Escola 1</small></div></div></div>
+    <div class="callout"><strong>Ouro</strong> E13 · Escola 1 · <strong>Prata</strong> E20 · Escola 10 · <strong>Bronze</strong> E1 · Escola 1</div></template><template id="bracket-level-2">
+    <div class="group-grid"><details class="group"><summary>Grupo A · 5 inscritos · 2 classificados</summary>
+      <p class="subtle scroll-help">Deslize a tabela para ver todas as colunas.</p>
+    <div class="table-scroll" tabindex="0" role="region" aria-label="Tabela de estudante"><table class=""><thead><tr>
+    <th scope="col">Estudante</th><th scope="col">1ª / 2ª tentativa</th><th scope="col">Chave</th></tr></thead><tbody><tr><th scope="row">E1 · Escola 4</th><td>86,04 s / 62,65 s</td><td>Cabeça 1</td></tr><tr><th scope="row">E18 · Escola 5</th><td>203,31 s / 76,61 s</td><td>Cabeça 5</td></tr><tr><th scope="row">E14 · Escola 10</th><td>inválida / 83,85 s</td><td>—</td></tr><tr><th scope="row">E5 · Escola 1</th><td>113,45 s / 182,48 s</td><td>—</td></tr><tr><th scope="row">E9 · Escola 9</th><td>113,94 s / 186,05 s</td><td>—</td></tr></tbody></table></div></details><details class="group"><summary>Grupo B · 5 inscritos · 2 classificados</summary>
+      <p class="subtle scroll-help">Deslize a tabela para ver todas as colunas.</p>
+    <div class="table-scroll" tabindex="0" role="region" aria-label="Tabela de estudante"><table class=""><thead><tr>
+    <th scope="col">Estudante</th><th scope="col">1ª / 2ª tentativa</th><th scope="col">Chave</th></tr></thead><tbody><tr><th scope="row">E2 · Escola 10</th><td>149,79 s / 90,14 s</td><td>Cabeça 7</td></tr><tr><th scope="row">E17 · Escola 1</th><td>183,58 s / 101,36 s</td><td>Cabeça 8</td></tr><tr><th scope="row">E13 · Escola 4</th><td>206,01 s / 129,11 s</td><td>—</td></tr><tr><th scope="row">E6 · Escola 5</th><td>201,05 s / 153,70 s</td><td>—</td></tr><tr><th scope="row">E10 · Escola 8</th><td>181,16 s / 198,08 s</td><td>—</td></tr></tbody></table></div></details><details class="group"><summary>Grupo C · 5 inscritos · 2 classificados</summary>
+      <p class="subtle scroll-help">Deslize a tabela para ver todas as colunas.</p>
+    <div class="table-scroll" tabindex="0" role="region" aria-label="Tabela de estudante"><table class=""><thead><tr>
+    <th scope="col">Estudante</th><th scope="col">1ª / 2ª tentativa</th><th scope="col">Chave</th></tr></thead><tbody><tr><th scope="row">E7 · Escola 12</th><td>126,17 s / 68,80 s</td><td>Cabeça 2</td></tr><tr><th scope="row">E3 · Escola 7</th><td>166,45 s / 86,99 s</td><td>Cabeça 6</td></tr><tr><th scope="row">E11 · Escola 2</th><td>194,94 s / 121,48 s</td><td>—</td></tr><tr><th scope="row">E20 · Escola 3</th><td>168,85 s / 143,68 s</td><td>—</td></tr><tr><th scope="row">E16 · Escola 11</th><td>193,25 s / 186,25 s</td><td>—</td></tr></tbody></table></div></details><details class="group"><summary>Grupo D · 5 inscritos · 2 classificados</summary>
+      <p class="subtle scroll-help">Deslize a tabela para ver todas as colunas.</p>
+    <div class="table-scroll" tabindex="0" role="region" aria-label="Tabela de estudante"><table class=""><thead><tr>
+    <th scope="col">Estudante</th><th scope="col">1ª / 2ª tentativa</th><th scope="col">Chave</th></tr></thead><tbody><tr><th scope="row">E8 · Escola 3</th><td>73,75 s / 137,76 s</td><td>Cabeça 3</td></tr><tr><th scope="row">E15 · Escola 7</th><td>235,10 s / 74,49 s</td><td>Cabeça 4</td></tr><tr><th scope="row">E4 · Escola 11</th><td>79,67 s / inválida</td><td>—</td></tr><tr><th scope="row">E12 · Escola 6</th><td>81,00 s / 222,28 s</td><td>—</td></tr><tr><th scope="row">E19 · Escola 12</th><td>179,92 s / 228,70 s</td><td>—</td></tr></tbody></table></div></details></div>
+    
+    <div class="bracket"><div class="round"><h4>Quartas de final</h4><small>11:48–12:00</small>
+    <div class="match"><strong>Duelo 1</strong><span class="player">E1 · Escola 4 · 99,68 s / 156,49 s</span><span class="player win">E17 · Escola 1 · 83,86 s / 185,13 s</span>
+        <small>Avança ou vence: E17 · Escola 1</small></div><div class="match"><strong>Duelo 2</strong><span class="player">E15 · Escola 7 · 209,76 s / 218,25 s</span><span class="player win">E18 · Escola 5 · 216,62 s / 205,64 s</span>
+        <small>Avança ou vence: E18 · Escola 5</small></div><div class="match"><strong>Duelo 3</strong><span class="player">E7 · Escola 12 · 193,29 s / 164,54 s</span><span class="player win">E2 · Escola 10 · 117,91 s / 116,25 s</span>
+        <small>Avança ou vence: E2 · Escola 10</small></div><div class="match"><strong>Duelo 4</strong><span class="player">E8 · Escola 3 · 183,74 s / 221,97 s</span><span class="player win">E3 · Escola 7 · 171,29 s / 110,63 s</span>
+        <small>Avança ou vence: E3 · Escola 7</small></div></div><div class="round"><h4>Semifinais</h4><small>12:00–12:12</small>
+    <div class="match"><strong>Duelo 1</strong><span class="player win">E17 · Escola 1 · 78,39 s / 165,31 s</span><span class="player">E18 · Escola 5 · 179,48 s / 120,20 s</span>
+        <small>Avança ou vence: E17 · Escola 1</small></div><div class="match"><strong>Duelo 2</strong><span class="player">E2 · Escola 10 · 150,59 s / 132,31 s</span><span class="player win">E3 · Escola 7 · 137,64 s / 123,86 s</span>
+        <small>Avança ou vence: E3 · Escola 7</small></div></div><div class="round"><h4>Final</h4><small>12:12–12:24</small>
+    <div class="match"><strong>Ouro e prata</strong><span class="player win">E17 · Escola 1 · 119,08 s / 161,99 s</span><span class="player">E3 · Escola 7 · inválida / 205,49 s</span>
+        <small>Avança ou vence: E17 · Escola 1</small></div><div class="match"><strong>Disputa de bronze</strong><span class="player win">E18 · Escola 5 · 159,81 s / inválida</span><span class="player">E2 · Escola 10 · 232,48 s / 190,77 s</span>
+        <small>Avança ou vence: E18 · Escola 5</small></div></div></div>
+    <div class="callout"><strong>Ouro</strong> E17 · Escola 1 · <strong>Prata</strong> E3 · Escola 7 · <strong>Bronze</strong> E18 · Escola 5</div></template><template id="bracket-level-3">
+    <div class="group-grid"><details class="group"><summary>Grupo A · 4 inscritos · 2 classificados</summary>
+      <p class="subtle scroll-help">Deslize a tabela para ver todas as colunas.</p>
+    <div class="table-scroll" tabindex="0" role="region" aria-label="Tabela de estudante"><table class=""><thead><tr>
+    <th scope="col">Estudante</th><th scope="col">1ª / 2ª tentativa</th><th scope="col">Chave</th></tr></thead><tbody><tr><th scope="row">E1 · Escola 10</th><td>184,13 s / 66,33 s</td><td>Cabeça 3</td></tr><tr><th scope="row">E14 · Escola 3</th><td>inválida / 172,70 s</td><td>Cabeça 8</td></tr><tr><th scope="row">E5 · Escola 4</th><td>234,92 s / 192,56 s</td><td>—</td></tr><tr><th scope="row">E9 · Escola 5</th><td>inválida / 229,49 s</td><td>—</td></tr></tbody></table></div></details><details class="group"><summary>Grupo B · 4 inscritos · 2 classificados</summary>
+      <p class="subtle scroll-help">Deslize a tabela para ver todas as colunas.</p>
+    <div class="table-scroll" tabindex="0" role="region" aria-label="Tabela de estudante"><table class=""><thead><tr>
+    <th scope="col">Estudante</th><th scope="col">1ª / 2ª tentativa</th><th scope="col">Chave</th></tr></thead><tbody><tr><th scope="row">E10 · Escola 11</th><td>60,17 s / 191,93 s</td><td>Cabeça 1</td></tr><tr><th scope="row">E2 · Escola 3</th><td>117,81 s / 176,99 s</td><td>Cabeça 6</td></tr><tr><th scope="row">E13 · Escola 10</th><td>233,23 s / 197,26 s</td><td>—</td></tr><tr><th scope="row">E6 · Escola 12</th><td>inválida / 216,30 s</td><td>—</td></tr></tbody></table></div></details><details class="group"><summary>Grupo C · 4 inscritos · 2 classificados</summary>
+      <p class="subtle scroll-help">Deslize a tabela para ver todas as colunas.</p>
+    <div class="table-scroll" tabindex="0" role="region" aria-label="Tabela de estudante"><table class=""><thead><tr>
+    <th scope="col">Estudante</th><th scope="col">1ª / 2ª tentativa</th><th scope="col">Chave</th></tr></thead><tbody><tr><th scope="row">E3 · Escola 7</th><td>161,47 s / 62,96 s</td><td>Cabeça 2</td></tr><tr><th scope="row">E11 · Escola 8</th><td>78,97 s / 233,88 s</td><td>Cabeça 4</td></tr><tr><th scope="row">E16 · Escola 1</th><td>143,80 s / 80,53 s</td><td>—</td></tr><tr><th scope="row">E7 · Escola 2</th><td>inválida / 100,79 s</td><td>—</td></tr></tbody></table></div></details><details class="group"><summary>Grupo D · 4 inscritos · 2 classificados</summary>
+      <p class="subtle scroll-help">Deslize a tabela para ver todas as colunas.</p>
+    <div class="table-scroll" tabindex="0" role="region" aria-label="Tabela de estudante"><table class=""><thead><tr>
+    <th scope="col">Estudante</th><th scope="col">1ª / 2ª tentativa</th><th scope="col">Chave</th></tr></thead><tbody><tr><th scope="row">E15 · Escola 7</th><td>145,58 s / 90,81 s</td><td>Cabeça 5</td></tr><tr><th scope="row">E12 · Escola 6</th><td>125,74 s / 157,92 s</td><td>Cabeça 7</td></tr><tr><th scope="row">E8 · Escola 9</th><td>159,96 s / inválida</td><td>—</td></tr><tr><th scope="row">E4 · Escola 1</th><td>167,10 s / 226,35 s</td><td>—</td></tr></tbody></table></div></details></div>
+    
+    <div class="bracket"><div class="round"><h4>Quartas de final</h4><small>13:03–13:15</small>
+    <div class="match"><strong>Duelo 1</strong><span class="player">E10 · Escola 11 · 160,75 s / 194,09 s</span><span class="player win">E14 · Escola 3 · 143,08 s / 65,89 s</span>
+        <small>Avança ou vence: E14 · Escola 3</small></div><div class="match"><strong>Duelo 2</strong><span class="player win">E11 · Escola 8 · 82,50 s / 123,66 s</span><span class="player">E15 · Escola 7 · 141,34 s / 193,38 s</span>
+        <small>Avança ou vence: E11 · Escola 8</small></div><div class="match"><strong>Duelo 3</strong><span class="player">E3 · Escola 7 · inválida / 214,30 s</span><span class="player win">E12 · Escola 6 · inválida / 103,97 s</span>
+        <small>Avança ou vence: E12 · Escola 6</small></div><div class="match"><strong>Duelo 4</strong><span class="player">E1 · Escola 10 · 219,56 s / 162,94 s</span><span class="player win">E2 · Escola 3 · 223,64 s / 65,25 s</span>
+        <small>Avança ou vence: E2 · Escola 3</small></div></div><div class="round"><h4>Semifinais</h4><small>13:15–13:27</small>
+    <div class="match"><strong>Duelo 1</strong><span class="player win">E14 · Escola 3 · 213,46 s / 114,55 s</span><span class="player">E11 · Escola 8 · inválida / 210,88 s</span>
+        <small>Avança ou vence: E14 · Escola 3</small></div><div class="match"><strong>Duelo 2</strong><span class="player">E12 · Escola 6 · 215,33 s / 203,80 s</span><span class="player win">E2 · Escola 3 · 227,01 s / 97,26 s</span>
+        <small>Avança ou vence: E2 · Escola 3</small></div></div><div class="round"><h4>Final</h4><small>13:27–13:39</small>
+    <div class="match"><strong>Ouro e prata</strong><span class="player">E14 · Escola 3 · 158,28 s / 119,47 s</span><span class="player win">E2 · Escola 3 · 122,45 s / 78,93 s</span>
+        <small>Avança ou vence: E2 · Escola 3</small></div><div class="match"><strong>Disputa de bronze</strong><span class="player">E11 · Escola 8 · 148,38 s / 205,54 s</span><span class="player win">E12 · Escola 6 · 160,38 s / 64,80 s</span>
+        <small>Avança ou vence: E12 · Escola 6</small></div></div></div>
+    <div class="callout"><strong>Ouro</strong> E2 · Escola 3 · <strong>Prata</strong> E14 · Escola 3 · <strong>Bronze</strong> E12 · Escola 6</div></template><template id="bracket-level-4">
+    <div class="group-grid"><details class="group"><summary>Grupo A · 6 inscritos · 2 classificados</summary>
+      <p class="subtle scroll-help">Deslize a tabela para ver todas as colunas.</p>
+    <div class="table-scroll" tabindex="0" role="region" aria-label="Tabela de estudante"><table class=""><thead><tr>
+    <th scope="col">Estudante</th><th scope="col">1ª / 2ª tentativa</th><th scope="col">Chave</th></tr></thead><tbody><tr><th scope="row">E7 · Escola 4</th><td>153,09 s / 76,32 s</td><td>Cabeça 1</td></tr><tr><th scope="row">E1 · Escola 11</th><td>130,78 s / 87,50 s</td><td>Cabeça 3</td></tr><tr><th scope="row">E9 · Escola 1</th><td>110,79 s / 173,59 s</td><td>—</td></tr><tr><th scope="row">E3 · Escola 5</th><td>195,62 s / 270,65 s</td><td>—</td></tr><tr><th scope="row">E11 · Escola 3</th><td>215,92 s / 271,61 s</td><td>—</td></tr><tr><th scope="row">E5 · Escola 6</th><td>inválida / 219,00 s</td><td>—</td></tr></tbody></table></div></details><details class="group"><summary>Grupo B · 6 inscritos · 2 classificados</summary>
+      <p class="subtle scroll-help">Deslize a tabela para ver todas as colunas.</p>
+    <div class="table-scroll" tabindex="0" role="region" aria-label="Tabela de estudante"><table class=""><thead><tr>
+    <th scope="col">Estudante</th><th scope="col">1ª / 2ª tentativa</th><th scope="col">Chave</th></tr></thead><tbody><tr><th scope="row">E6 · Escola 9</th><td>79,58 s / 126,63 s</td><td>Cabeça 2</td></tr><tr><th scope="row">E4 · Escola 12</th><td>96,16 s / 127,47 s</td><td>Cabeça 4</td></tr><tr><th scope="row">E2 · Escola 2</th><td>107,30 s / 107,81 s</td><td>—</td></tr><tr><th scope="row">E10 · Escola 8</th><td>inválida / 183,54 s</td><td>—</td></tr><tr><th scope="row">E8 · Escola 10</th><td>239,19 s / 196,46 s</td><td>—</td></tr><tr><th scope="row">E12 · Escola 7</th><td>223,73 s / 249,48 s</td><td>—</td></tr></tbody></table></div></details></div>
+    
+    <div class="bracket"><div class="round"><h4>Semifinais</h4><small>14:22–14:36</small>
+    <div class="match"><strong>Duelo 1</strong><span class="player win">E7 · Escola 4 · 140,13 s / 124,07 s</span><span class="player">E4 · Escola 12 · 249,72 s / 267,21 s</span>
+        <small>Avança ou vence: E7 · Escola 4</small></div><div class="match"><strong>Duelo 2</strong><span class="player win">E6 · Escola 9 · 195,24 s / 203,25 s</span><span class="player">E1 · Escola 11 · 255,91 s / 231,78 s</span>
+        <small>Avança ou vence: E6 · Escola 9</small></div></div><div class="round"><h4>Final</h4><small>14:36–14:50</small>
+    <div class="match"><strong>Ouro e prata</strong><span class="player">E7 · Escola 4 · inválida / 255,82 s</span><span class="player win">E6 · Escola 9 · 177,03 s / 185,15 s</span>
+        <small>Avança ou vence: E6 · Escola 9</small></div><div class="match"><strong>Disputa de bronze</strong><span class="player">E4 · Escola 12 · 103,57 s / 113,31 s</span><span class="player win">E1 · Escola 11 · 73,23 s / 244,83 s</span>
+        <small>Avança ou vence: E1 · Escola 11</small></div></div></div>
+    <div class="callout"><strong>Ouro</strong> E6 · Escola 9 · <strong>Prata</strong> E7 · Escola 4 · <strong>Bronze</strong> E1 · Escola 11</div></template></div>
+  </details></section>
+    </div>
+    <footer class="footer"><span>Desafio LeMA · DEMAT / UEPG</span><span>Visão pública do cenário demonstrativo</span></footer>
+  </main>
+</body>
+</html>

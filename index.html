@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="description" content="Simulador de planejamento da Olimpíada de Puzzles e da Competição de Jogos e Quebra-Cabeças do LeMA.">
+  <title>Desafio LeMA · Simulador da comissão</title>
+  <link rel="icon" href="./marca.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./estilo.css?v=4">
+  <script type="module" src="./public.mjs?v=4"></script>
+</head>
+<body>
+  <a class="skip" href="#principal">Ir ao conteúdo</a>
+  <header class="mast">
+    <div class="wrap mast-inner">
+      <a class="brand" href="./"><img class="logo" src="./marca.svg" width="42" height="42" alt=""><span><strong>Desafio LeMA</strong><small>Licenciandos em Matemática em Ação</small></span></a>
+      <a class="private" href="https://desafio-lema-simulador.pastelkey1.chatgpt.site/simulador"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="6" y="11" width="12" height="9" rx="2"/><path d="M8 11V8a4 4 0 1 1 8 0v3m-4 3v3"/></svg> Área do responsável</a>
+    </div>
+  </header>
+  <main class="wrap" id="principal">
+    <section class="hero" aria-labelledby="title">
+      <div class="hero-text">
+        <p class="edition">Planejamento da comissão</p>
+        <h1 id="title">Propostas do<br><span class="hero-name">Desafio LeMA</span></h1>
+        <p>Confira as propostas da Olimpíada e da Competição para a final presencial na UEPG.</p>
+        <p class="public-example">Cenário demonstrativo · resultados fictícios</p>
+      </div>
+      <div class="hero-art">
+        <span class="tangram tangram-amber" aria-hidden="true"></span>
+        <span class="tangram tangram-violet" aria-hidden="true"></span>
+        <span class="tangram tangram-blue" aria-hidden="true"></span>
+        <span class="tangram tangram-green" aria-hidden="true"></span>
+        <img class="hero-logo" src="./lema-logo.webp" width="2048" height="1711" alt="Logomarca do projeto Licenciandos em Matemática em Ação">
+      </div>
+    </section>
+    <nav class="nav" aria-label="Seções do simulador">
+      <a href="./" data-tab="comparar" aria-current="page">Comparar</a>
+      <a href="./olimpiada/" data-tab="olimpiada"><span class="nav-letter a">A</span> Olimpíada</a>
+      <a href="./competicao/" data-tab="competicao"><span class="nav-letter b">B</span> Competição</a>
+      <a href="./comissao/" data-tab="comissao">Comissão e hipóteses</a>
+    </nav>
+    <div class="layout public-layout">
+      <section id="workspace" aria-label="Resultados do cenário demonstrativo"><div class="heading"><div><h2 tabindex="-1" id="section-heading">Comparar propostas</h2><p>Cenário de 12 escolas inscritas e 96 participantes.</p></div></div>
+    <div class="summary-grid"><article class="panel summary-card a">
+    <div class="card-title"><span class="badge a">A</span><h3>Olimpíada de Puzzles</h3></div>
+    <p class="subtle">Prova presencial em fase única</p>
+    <div class="statgrid"><div class="metric"><strong>1</strong><small>salas para o maior nível</small></div><div class="metric"><strong>108</strong><small>cadernos com reserva</small></div><div class="metric"><strong>1 h 40 min</strong><small>na UEPG</small></div></div>
+    <div class="card-foot"><span class="status">Cabe na janela</span><a href="./olimpiada/">Abrir proposta A</a></div>
+  </article><article class="panel summary-card b">
+    <div class="card-title"><span class="badge b">B</span><h3>Competição de Jogos</h3></div>
+    <p class="subtle">Grupos e chaveamento eliminatório</p>
+    <div class="statgrid"><div class="metric"><strong>8</strong><small>postos no pico</small></div><div class="metric"><strong>45</strong><small>kits com reserva</small></div><div class="metric"><strong>7 h 30 min</strong><small>na UEPG</small></div></div>
+    <div class="card-foot"><span class="status">Cabe na janela</span><a href="./competicao/">Abrir proposta B</a></div>
+  </article></div>
+    
+    <div class="section-tools"><button type="button" class="button text-button" id="toggle-sections">Expandir todas as seções</button></div>
+    <details class="panel section-fold fold" data-fold-id="compare-timeline" open>
+    <summary class="fold-summary"><h3 class="fold-title"><span>Cronograma comparativo</span><small>Etapas e tempo das duas propostas</small></h3></summary>
+    <div class="fold-body"><p>Em ambas, as semanas 1 a 11 cobrem edital, inscrições, formação docente, seletivas, indicações e preparação da final.</p>
+    <div class="timeline">
+    <div class="type-a"><div class="timeline-title"><span class="badge a">A</span><h4>Olimpíada de Puzzles</h4></div><ol><li><strong>Semanas 1–11</strong><span>Caderno de treino, produção das provas e impressão na comissão.</span></li><li><strong>Prova presencial</strong><span>Semana 12 (sugestão) · 1 h 40 min de programação.</span></li><li><strong>Correção, revisão e recursos</strong><span>9 dias corridos estimados.</span></li><li><strong>Divulgação dos premiados e do local</strong><span>Na data mais tardia entre 1 mês após a prova e o fim dos 9 dias de correção, revisão e recursos</span></li><li><strong>Cerimônia e devolutiva</strong><span>7 dias após a divulgação · Parecer e gabarito comentado às escolas.</span></li></ol></div>
+    <div class="type-b"><div class="timeline-title"><span class="badge b">B</span><h4>Competição de Jogos</h4></div><ol><li><strong>Semanas 1–11</strong><span>Desafios no edital, formação, preparação dos kits e ensaio da arbitragem.</span></li><li><strong>Final em grupos e mata-mata</strong><span>Semana 12 (sugestão) · 7 h 30 min de programação.</span></li><li><strong>Conferência e premiação</strong><span>No dia da final · Pódio condicionado a resultados válidos.</span></li><li><strong>Devolutiva</strong><span>Até duas semanas depois, conforme cronograma sugerido.</span></li></ol></div></div>
+    <div class="timebar"><strong>Olimpíada</strong><span class="bar" aria-hidden="true"><span class="fill" style="width:22.22222222222222%"></span></span><span>1 h 40 min</span></div>
+    <div class="timebar"><strong>Competição</strong><span class="bar" aria-hidden="true"><span class="fill b" style="width:100%"></span></span><span>7 h 30 min</span></div></div>
+  </details>
+    <details class="panel section-fold fold" data-fold-id="compare-feasibility">
+    <summary class="fold-summary"><h3 class="fold-title"><span>Tabela de viabilidade</span><small>Capacidade, equipe, materiais e premiação</small></h3></summary>
+    <div class="fold-body"><p>Os indicadores respondem às equipes, aos espaços e aos tempos configurados em cada proposta.</p>
+    <p class="subtle scroll-help">Deslize a tabela para ver todas as colunas.</p>
+    <div class="table-scroll" tabindex="0" role="region" aria-label="Tabela de indicador"><table class="compare-table"><thead><tr>
+    <th scope="col">Indicador</th><th scope="col">A · Olimpíada</th><th scope="col">B · Competição</th></tr></thead><tbody><tr><th scope="row">Capacidade</th><td>Cabe na janela. 5 salas para acomodar todos de uma vez.</td><td>Cabe na janela. 8 postos operáveis e 4 duelos simultâneos possíveis.</td></tr><tr><th scope="row">Equipe durante a final</th><td>5 aplicadores no pico programado, além de recepção e apoio volante.</td><td>8 árbitros para os postos no pico, além da mesa de resultados e equipe de montagem.</td></tr><tr><th scope="row">Materiais</th><td>108 cadernos impressos. Um PDF com 25 puzzles de treino e cinco provas com cinco questões cada.</td><td>45 kits por soma dos níveis, incluindo 5 de reserva. Cronômetros podem ser reutilizados entre níveis.</td></tr><tr><th scope="row">Trabalho posterior</th><td>19 h 12 min de correção, mais revisão, recursos e devolutiva.</td><td>Registro e conferência durante a final. Devolutiva às escolas após o evento.</td></tr><tr><th scope="row">Premiação</th><td>73 distinções no cenário fictício. O número final depende das notas e dos cortes.</td><td>Até 15 lugares de pódio neste cenário. Entrega no dia da final.</td></tr><tr><th scope="row">Ponto de atenção</th><td>Cabe à equipe validar rubricas, impressão acessível e quantidade variável de distinções.</td><td>Cabe à equipe validar kits equivalentes, duração por desafio e protocolo de arbitragem.</td></tr></tbody></table></div></div>
+  </details></section>
+    </div>
+    <footer class="footer"><span>Desafio LeMA · DEMAT / UEPG</span><span>Visão pública do cenário demonstrativo</span></footer>
+  </main>
+</body>
+</html>

@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="description" content="Simulador de planejamento da Olimpíada de Puzzles e da Competição de Jogos e Quebra-Cabeças do LeMA.">
+  <title>Desafio LeMA · Simulador da comissão</title>
+  <link rel="icon" href="../marca.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../estilo.css?v=4">
+  <script type="module" src="../public.mjs?v=4"></script>
+</head>
+<body>
+  <a class="skip" href="#principal">Ir ao conteúdo</a>
+  <header class="mast">
+    <div class="wrap mast-inner">
+      <a class="brand" href="../"><img class="logo" src="../marca.svg" width="42" height="42" alt=""><span><strong>Desafio LeMA</strong><small>Licenciandos em Matemática em Ação</small></span></a>
+      <a class="private" href="https://desafio-lema-simulador.pastelkey1.chatgpt.site/simulador"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="6" y="11" width="12" height="9" rx="2"/><path d="M8 11V8a4 4 0 1 1 8 0v3m-4 3v3"/></svg> Área do responsável</a>
+    </div>
+  </header>
+  <main class="wrap" id="principal">
+    <section class="hero" aria-labelledby="title">
+      <div class="hero-text">
+        <p class="edition">Planejamento da comissão</p>
+        <h1 id="title">Propostas do<br><span class="hero-name">Desafio LeMA</span></h1>
+        <p>Confira as propostas da Olimpíada e da Competição para a final presencial na UEPG.</p>
+        <p class="public-example">Cenário demonstrativo · resultados fictícios</p>
+      </div>
+      <div class="hero-art">
+        <span class="tangram tangram-amber" aria-hidden="true"></span>
+        <span class="tangram tangram-violet" aria-hidden="true"></span>
+        <span class="tangram tangram-blue" aria-hidden="true"></span>
+        <span class="tangram tangram-green" aria-hidden="true"></span>
+        <img class="hero-logo" src="../lema-logo.webp" width="2048" height="1711" alt="Logomarca do projeto Licenciandos em Matemática em Ação">
+      </div>
+    </section>
+    <nav class="nav" aria-label="Seções do simulador">
+      <a href="../" data-tab="comparar">Comparar</a>
+      <a href="../olimpiada/" data-tab="olimpiada" aria-current="page"><span class="nav-letter a">A</span> Olimpíada</a>
+      <a href="../competicao/" data-tab="competicao"><span class="nav-letter b">B</span> Competição</a>
+      <a href="../comissao/" data-tab="comissao">Comissão e hipóteses</a>
+    </nav>
+    <div class="layout public-layout">
+      <section id="workspace" aria-label="Resultados do cenário demonstrativo"><div class="heading"><span class="badge a">A</span><div><h2 tabindex="-1" id="section-heading">Olimpíada de Puzzles</h2><p>Prova presencial em fase única, com cinco questões inéditas por nível e 25 puzzles de treino distribuídos em um PDF.</p></div></div>
+    <div class="panel overview a">
+    <div class="statgrid"><div class="metric"><strong>1</strong><small>salas para o maior nível</small></div><div class="metric"><strong>5</strong><small>aplicadores no pico programado</small></div><div class="metric"><strong>108</strong><small>cadernos com reserva</small></div></div>
+    <div class="overview-foot"><span class="status">Cabe na janela</span><span>1 h 40 min na UEPG</span></div>
+  </div>
+    <div class="section-tools"><button type="button" class="button text-button" id="toggle-sections">Expandir todas as seções</button></div>
+    
+    <details class="panel section-fold fold" data-fold-id="a-resources" open>
+    <summary class="fold-summary"><h3 class="fold-title"><span>Salas, equipe e impressão</span><small>Distribuição dos recursos por nível</small></h3></summary>
+    <div class="fold-body">
+      <p>Até 5 salas podem operar ao mesmo tempo. Para aplicar todos os níveis juntos, reserve 5 salas e 5 aplicadores.</p>
+      <p class="subtle scroll-help">Deslize a tabela para ver todas as colunas.</p>
+    <div class="table-scroll" tabindex="0" role="region" aria-label="Tabela de nível"><table class=""><thead><tr>
+    <th scope="col">Nível</th><th scope="col">Presentes</th><th scope="col">Salas</th><th scope="col">Cadernos</th></tr></thead><tbody><tr><th scope="row">N1 · 1º–3º EF</th><td>24</td><td>1</td><td>27</td></tr><tr><th scope="row">N2 · 4º–5º EF</th><td>24</td><td>1</td><td>27</td></tr><tr><th scope="row">N3 · 6º–7º EF</th><td>20</td><td>1</td><td>22</td></tr><tr><th scope="row">N4 · 8º–9º EF</th><td>16</td><td>1</td><td>18</td></tr><tr><th scope="row">N5 · Ensino Médio</th><td>12</td><td>1</td><td>14</td></tr></tbody></table></div>
+      
+    </div>
+  </details>
+    <details class="panel section-fold fold" data-fold-id="a-schedule">
+    <summary class="fold-summary"><h3 class="fold-title"><span>Programação na UEPG</span><small>1 h 40 min de programação</small></h3></summary>
+    <div class="fold-body"><p>Semana 12 (sugestão) · Cabe na janela. Janela de 4 h. Total programado de 1 h 40 min, incluindo recolhimento e troca de salas.</p>
+      <ul class="schedule-list"><li><span class="timeslot">08:00–08:45</span><span><strong>N1 · 1º ao 3º ano do EF</strong> · 1 sala · 1 aplicador</span></li><li><span class="timeslot">08:00–09:00</span><span><strong>N2 · 4º e 5º anos do EF</strong> · 1 sala · 1 aplicador</span></li><li><span class="timeslot">08:00–09:15</span><span><strong>N3 · 6º e 7º anos do EF</strong> · 1 sala · 1 aplicador</span></li><li><span class="timeslot">08:00–09:30</span><span><strong>N4 · 8º e 9º anos do EF</strong> · 1 sala · 1 aplicador</span></li><li><span class="timeslot">08:00–09:30</span><span><strong>N5 · Ensino Médio</strong> · 1 sala · 1 aplicador</span></li></ul>
+    </div>
+  </details>
+    <details class="panel section-fold fold" data-fold-id="a-awards">
+    <summary class="fold-summary"><h3 class="fold-title"><span>Correção e premiação</span><small>Distinções por nota de corte</small></h3></summary>
+    <div class="fold-body"><p>19 h 12 min de trabalho de correção. 2 dias de correção, 2 dias de revisão e 5 dias para recursos.</p>
+      <p class="subtle scroll-help">Deslize a tabela para ver todas as colunas.</p>
+    <div class="table-scroll" tabindex="0" role="region" aria-label="Tabela de nível"><table class=""><thead><tr>
+    <th scope="col">Nível</th><th scope="col">Ouro</th><th scope="col">Prata</th><th scope="col">Bronze</th><th scope="col">Menção honrosa</th></tr></thead><tbody><tr><th scope="row">N1</th><td>3</td><td>7</td><td>7</td><td>2</td></tr><tr><th scope="row">N2</th><td>7</td><td>3</td><td>3</td><td>3</td></tr><tr><th scope="row">N3</th><td>5</td><td>6</td><td>3</td><td>2</td></tr><tr><th scope="row">N4</th><td>2</td><td>2</td><td>6</td><td>3</td></tr><tr><th scope="row">N5</th><td>2</td><td>1</td><td>5</td><td>1</td></tr></tbody></table></div>
+      <p class="subtle">Cortes simulados, em pontos: Ouro ≥ 85 · Prata ≥ 70 · Bronze ≥ 55 · Menção honrosa ≥ 45. Certificado de participação para quem fizer a prova.</p>
+      <div class="callout">Divulgação dos premiados e do local da cerimônia: <strong>Na data mais tardia entre 1 mês após a prova e o fim dos 9 dias de correção, revisão e recursos</strong>. Cerimônia: <strong>7 dias após a divulgação</strong>. Os números da tabela usam notas fictícias.</div>
+    </div>
+  </details></section>
+    </div>
+    <footer class="footer"><span>Desafio LeMA · DEMAT / UEPG</span><span>Visão pública do cenário demonstrativo</span></footer>
+  </main>
+</body>
+</html>

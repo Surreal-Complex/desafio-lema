@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="description" content="Simulador de planejamento da Olimpíada de Puzzles e da Competição de Jogos e Quebra-Cabeças do LeMA.">
+  <title>Desafio LeMA · Simulador da comissão</title>
+  <link rel="icon" href="../marca.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../estilo.css?v=4">
+  <script type="module" src="../public.mjs?v=4"></script>
+</head>
+<body>
+  <a class="skip" href="#principal">Ir ao conteúdo</a>
+  <header class="mast">
+    <div class="wrap mast-inner">
+      <a class="brand" href="../"><img class="logo" src="../marca.svg" width="42" height="42" alt=""><span><strong>Desafio LeMA</strong><small>Licenciandos em Matemática em Ação</small></span></a>
+      <a class="private" href="https://desafio-lema-simulador.pastelkey1.chatgpt.site/simulador"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="6" y="11" width="12" height="9" rx="2"/><path d="M8 11V8a4 4 0 1 1 8 0v3m-4 3v3"/></svg> Área do responsável</a>
+    </div>
+  </header>
+  <main class="wrap" id="principal">
+    <section class="hero" aria-labelledby="title">
+      <div class="hero-text">
+        <p class="edition">Planejamento da comissão</p>
+        <h1 id="title">Propostas do<br><span class="hero-name">Desafio LeMA</span></h1>
+        <p>Confira as propostas da Olimpíada e da Competição para a final presencial na UEPG.</p>
+        <p class="public-example">Cenário demonstrativo · resultados fictícios</p>
+      </div>
+      <div class="hero-art">
+        <span class="tangram tangram-amber" aria-hidden="true"></span>
+        <span class="tangram tangram-violet" aria-hidden="true"></span>
+        <span class="tangram tangram-blue" aria-hidden="true"></span>
+        <span class="tangram tangram-green" aria-hidden="true"></span>
+        <img class="hero-logo" src="../lema-logo.webp" width="2048" height="1711" alt="Logomarca do projeto Licenciandos em Matemática em Ação">
+      </div>
+    </section>
+    <nav class="nav" aria-label="Seções do simulador">
+      <a href="../" data-tab="comparar">Comparar</a>
+      <a href="../olimpiada/" data-tab="olimpiada"><span class="nav-letter a">A</span> Olimpíada</a>
+      <a href="../competicao/" data-tab="competicao"><span class="nav-letter b">B</span> Competição</a>
+      <a href="../comissao/" data-tab="comissao" aria-current="page">Comissão e hipóteses</a>
+    </nav>
+    <div class="layout public-layout">
+      <section id="workspace" aria-label="Resultados do cenário demonstrativo"><div class="heading"><div><h2 tabindex="-1" id="section-heading">Comissão e hipóteses</h2><p>Responsabilidades para organizar as duas propostas e critérios usados nos cálculos.</p></div></div>
+  <div class="section-tools"><button type="button" class="button text-button" id="toggle-sections">Expandir todas as seções</button></div>
+  <details class="panel section-fold fold" data-fold-id="commission-roles" open>
+    <summary class="fold-summary"><h3 class="fold-title"><span>Responsabilidades da comissão</span><small>Frentes de trabalho das duas propostas</small></h3></summary>
+    <div class="fold-body"><p>Frentes sugeridas para a distribuição de tarefas entre os membros do LeMA.</p>
+    <p class="subtle scroll-help">Deslize a tabela para ver todas as colunas.</p>
+    <div class="table-scroll" tabindex="0" role="region" aria-label="Tabela de frente"><table class="compare-table responsibilities"><thead><tr>
+    <th scope="col">Frente</th><th scope="col">A · Olimpíada</th><th scope="col">B · Competição</th></tr></thead><tbody><tr><th scope="row">Coordenação e edital</th><td>Reservar salas e turnos na UEPG, definir calendário, cortes, critérios de recurso e cerimônia.</td><td>Reservar espaços e janelas, publicar desafio e limite de tempo por nível e validar a premiação no mesmo dia.</td></tr><tr><th scope="row">Comunicação e inscrições</th><td>Abrir formulário de escolas e de indicações, orientar seletivas e suplentes e confirmar salas.</td><td>Abrir os dois formulários, divulgar desafios também na formação e orientar como registrar tempos válidos.</td></tr><tr><th scope="row">Formação docente</th><td>Elaborar a oficina e entregar o PDF com 25 puzzles de treino.</td><td>Organizar a oficina e o PDF de regras, modelos e configurações de treino.</td></tr><tr><th scope="row">Materiais e acessibilidade</th><td>Produzir as cinco provas, revisar rubricas, imprimir cadernos comuns e acessíveis e preparar reservas.</td><td>Montar e testar kits equivalentes e reservas, cronômetros, posições iniciais e adaptações.</td></tr><tr><th scope="row">Operação no evento</th><td>Credenciar estudantes, treinar aplicadores, controlar horários e recolher e conferir as provas.</td><td>Organizar baterias, treinar e alocar árbitros, montar as chaves e registrar ocorrências.</td></tr><tr><th scope="row">Resultados e orçamento</th><td>Corrigir, revisar cortes, receber recursos, comprar distinções e avisar escolas sobre cerimônia e local.</td><td>Validar tempos e empates, conferir o pódio, comprar kits e distinções e realizar a entrega no dia.</td></tr><tr><th scope="row">Devolutiva e avaliação</th><td>Enviar notas, gabarito comentado e sugestões de reaplicação.</td><td>Enviar tempos e sugestões de estratégias, medir espera entre baterias e registrar ocorrências.</td></tr></tbody></table></div>
+  </div>
+  </details>
+  <details class="panel section-fold fold" data-fold-id="commission-assumptions">
+    <summary class="fold-summary"><h3 class="fold-title"><span>Hipóteses da simulação</span><small>Critérios usados para calcular os resultados</small></h3></summary>
+    <div class="fold-body"><ul class="hyp-list">
+    <li><strong>Participação.</strong> Os totais representam estudantes presentes. O limite de referência é quatro por escola em cada nível. A capacidade de cada nível supõe que todas as escolas cadastradas possam indicar estudantes para ele. A distribuição por escola da competição é fictícia.</li>
+    <li><strong>Salas da olimpíada.</strong> Divisão com arredondamento para cima por nível, sem misturar níveis na mesma sala. O programa tenta encaixar primeiro os níveis com provas mais longas. Todos os estudantes de um nível fazem a prova na mesma janela. As salas e os aplicadores são reutilizados após recolhimento e troca.</li>
+    <li><strong>Correção da olimpíada.</strong> Tempo total igual a presentes × minutos por prova. Corretores dividem o volume igualmente, com arredondamento para dias inteiros. Revisão e recursos se somam em dias corridos, incluindo fins de semana. Divulgação no dia mais tardio entre o fim dessas etapas e um mês-calendário após a prova.</li>
+    <li><strong>Distinções da olimpíada.</strong> Cada estudante recebe a maior distinção cujo corte tenha atingido. As notas fictícias vão de 25 a 100 com distribuição uniforme. Acima de 2.000 por nível, as quantidades são estimadas pela proporção dessa distribuição.</li>
+    <li><strong>Grupos e postos.</strong> São quatro grupos acima de 15 presentes, dois entre 8 e 15, e um entre 2 e 7. Classificam-se até dois por grupo, ou até quatro quando há 4 a 7 no nível. Um estudante faz demonstração. Cada posto usa um kit, um cronômetro e um árbitro. Cada duelo usa dois postos na mesma sala.</li>
+    <li><strong>Tempos e chave.</strong> Cada competidor tem duas tentativas na fase de grupos e nos duelos. O menor tempo válido prevalece, seguido pelo segundo. A simulação processa extras e vagas abertas, separa cabeças de chave e abre avanço sem duelo quando necessário. Quatro tentativas extras são o limite da simulação de um empate nos grupos. A comissão define a operação real conforme o edital.</li>
+    <li><strong>Agenda da competição.</strong> Os cinco níveis são escalonados em sequência. Cada bateria reserva o limite da tentativa mais montagem e conferência. A agenda inclui conferência após os grupos, conferência geral, cerimônia e uma reserva por nível. A janela de mata-mata cobre todas as vagas possíveis mesmo quando a simulação gera menos classificados, ou é ampliada se ocorrerem desempates que exigem mais tempo.</li>
+    <li><strong>Escopo dos recursos.</strong> Reserva de cadernos e kits é arredondada para cima por nível. Kits são somados porque os desafios diferem. Recepção, apoio volante, necessidades de acessibilidade e deslocamento precisam de dimensionamento pela comissão. A janela de viabilidade mede a programação calculada, enquanto a confirmação de espaços, pessoas e orçamento cabe à comissão.</li>
+  </ul></div>
+  </details>
+  </section>
+    </div>
+    <footer class="footer"><span>Desafio LeMA · DEMAT / UEPG</span><span>Visão pública do cenário demonstrativo</span></footer>
+  </main>
+</body>
+</html>
